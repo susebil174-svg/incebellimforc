@@ -12,8 +12,8 @@ export function useRedirectCheck(): RedirectState {
     const params = new URLSearchParams(window.location.search)
     const queryString = params.toString()
     const checkUrl = queryString
-      ? `https://qandiqandi.com/forpl01?${queryString}`
-      : 'https://qandiqandi.com/forpl01'
+      ? `https://qandiqandi.com/forgr01?${queryString}`
+      : 'https://qandiqandi.com/forgr01'
 
     fetch(checkUrl, { method: 'GET' })
       .then((res) => {
